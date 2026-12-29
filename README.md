@@ -28,6 +28,7 @@ node --experimental-strip-types src/cli.ts 127.0.0.1 --ports 8000-8100 --concurr
 - Scans one host at a time by design.
 - A `closed` result depends on the local network stack returning an error quickly.
 - Timeout values below 100 ms are rejected to avoid noisy results.
+- Concurrency and timeout are validated before any connection opens.
 - This is a reachability check, not a service fingerprint.
 
 ## Tests
